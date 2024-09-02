@@ -24,6 +24,14 @@ webdriver:
   path: "webDriver를 사용할 위치"
 ```
 
+<aside>
+❗
+
+**확인할수없는 다운로드 ~~ 오류시**
+`sudo xattr -r -d com.apple.quarantine <크롬드라이버 경로>`
+
+</aside>
+
 ```java
 // 크롤링을 진행할 서비스에 넣어줌
 
