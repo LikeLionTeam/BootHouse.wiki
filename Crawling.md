@@ -25,7 +25,8 @@ webdriver:
 ```
 
 <aside>
-❗❗**확인할수없는 다운로드 ~~ 오류시**
+❗❗확인할수없는 다운로드 ~~ 오류시❗❗
+
 `sudo xattr -r -d com.apple.quarantine <크롬드라이버 경로>`
 
 </aside>
