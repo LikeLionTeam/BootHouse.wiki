@@ -32,3 +32,37 @@
 | 공지사항 이미지 업로드 | POST         | /notice/upload         |
 | 공지사항 수정      | PUT          | /notice/{noticeId}     |
 | 공지사항 삭제      | DELETE       | /notice/{noticeId}     |
+
+- 부트캠프
+
+| **기능**      | **http 메서드** | **URI**                         |
+|-------------|--------------|---------------------------------|
+| 모든 부트캠프 보기  | GET          | /bootcamps                      |
+| 부트캠프의 코스 보기 | GET          | /bootcamps/{bootcampId}/courses |
+| 부트캠프 등록 폼   | GET          | /bootcamps/create               |
+| 부트캠프 등록     | POST         | /bootcamps/create               |
+
+- 코스
+
+| **기능**      | **http 메서드** | **URI**          |
+|-------------|--------------|------------------|
+| 모집 중인 캠프 조회 | GET          | /bootcamps/camps |
+| 코스 상세 보기    | GET          | /course/{id}     |
+
+- 리뷰
+
+
+
+- 찜하기
+
+| **기능** | **http 메서드** | **URI**                  |
+|--------|--------------|--------------------------|
+| 코스 찜하기 | GET          | /likes/course            |
+| 리뷰 찜하기 | GET          | /likes/review/{reviewId} |
+
+- 공지사항
+
+| **기능**     | **http 메서드** | **URI**            |
+|------------|--------------|--------------------|
+| 공지사항 모두 보기 | GET          | /notice            |
+| 공지사항 상세 보기 | GET          | /notice/{noticeId} |
