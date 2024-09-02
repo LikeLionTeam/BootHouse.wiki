@@ -85,5 +85,5 @@ private String WEB_DRIVER_PATH;
     
 2. 각각의 페이지에 접속할때, 로딩시간이 충분하지않아 데이터들을 제대로 불러오지 못함
 
-➤  `Thread.sleep(2000);`  명령어를 통해 로딩 시간 확보하여 해결
+    ➤  `Thread.sleep(2000);`  명령어를 통해 로딩 시간 확보하여 해결
 </aside>
