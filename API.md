@@ -51,7 +51,17 @@
 
 - 리뷰
 
-
+| **기능**    | **http 메서드** | **URI**                    |
+|-----------|--------------|----------------------------|
+| 모든 리뷰 보기  | GET          | /reviews                   |
+| 리뷰 검색하기   | GET          | /reviews/search            |
+| 리뷰 정렬하기   | GET          | /reviews/sort              |
+| 리뷰 상세 보기  | GET          | /reviews/{reviewId}        |
+| 리뷰 작성하기 폼 | GET          | /reviews/new/{courseId}    |
+| 리뷰 작성하기   | POST         | /reviews/new/{courseId}    |
+| 리뷰 수정하기 폼 | GET          | /reviews/{reviewId}/edit   |
+| 리뷰 수정하기   | POST         | /reviews/{reviewId}/edit   |
+| 리뷰 삭제하기   | POST         | /reviews/{reviewId}/delete |
 
 - 찜하기
 
