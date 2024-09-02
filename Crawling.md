@@ -53,10 +53,10 @@ private String WEB_DRIVER_PATH;
     
     : 크롤링 하려는 페이지의 원하는 부분 우클릭 → 검사 클릭 → cssSelector 복사
     
-    `findElements(By.*cssSelector*("복사해온 cssSelector"));`
+    `findElements(By.cssSelector("복사해온 cssSelector"));`
     
     ex)
-    `elements = webDriver.findElements(By.*cssSelector*("body > main > section > div:nth-child(5) > div > section > ul > li"));`
+    `elements = webDriver.findElements(By.cssSelector("body > main > section > div:nth-child(5) > div > section > ul > li"));`
     
     → cssSelector는 특정 태그나 단순한 클래스/ID를 이용하여 데이터를 찾아올때 유리 (속도 빠름)
     
@@ -67,7 +67,7 @@ private String WEB_DRIVER_PATH;
     `findElements(By.xpath("복사해온 xpath"));`
     
     ex)
-    `testExists = webDriver.findElement(By.*xpath*("//*[contains(text(), '선발절차')]"));`
+    `testExists = webDriver.findElement(By.xpath("//*[contains(text(), '선발절차')]"));`
     
     → xpath는  요소 내 특정 텍스트를 찾는 작업에 유리 (속도 느림)
     
