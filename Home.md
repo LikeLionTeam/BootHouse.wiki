@@ -1,1 +1,5 @@
-Welcome to the BootHouse wiki!
+## 프로젝트 소개
+
+## 주요 기능 요약
+
+## 목차 (다른 페이지로의 링크)
