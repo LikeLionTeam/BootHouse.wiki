@@ -84,7 +84,7 @@ api 호출이 일정 시간 초과시 시간을 저장하는 기능 입니다.
 - 프록시가 Aop를 적용하고 실제 객체를 호출 하는 흐름인데 Aop가 적용된 객체에서 또 Aop관련 로직을 호출 할 경우 따로 참조하는 지칭이 없으면 `this`라는 키워드가 자동으로 붙기때문에 프록시 대신 실제 객체를 호출 하기 때문에 Aop적용이 되지 않습니다.
 
 ```java
-    @Transactional
+    @Around("execution(* likelion.eight.domain..*Service.*(..))")
     public Object transactionLog(ProceedingJoinPoint joinPoint) throws Throwable{
         //long startTime = System.currentTimeMillis();
 
@@ -105,7 +105,7 @@ api 호출이 일정 시간 초과시 시간을 저장하는 기능 입니다.
             String methodName = joinPoint.getSignature().toShortString();
             long executionTime = clockHolder.systemMillis() - startTime;
             log.info("long executionTime={}", executionTime);
-            // 별도의 LogService로 메서드를 분리해서 호출
+            // @Transactional이 선언된 별도의 LogService로 메서드를 분리해서 호출
             logService.saveTxLog(methodName, executionTime);
         }
     }
