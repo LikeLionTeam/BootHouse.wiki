@@ -86,8 +86,6 @@ api 호출이 일정 시간 초과시 시간을 저장하는 기능 입니다.
 ```java
     @Around("execution(* likelion.eight.domain..*Service.*(..))")
     public Object transactionLog(ProceedingJoinPoint joinPoint) throws Throwable{
-        //long startTime = System.currentTimeMillis();
-
         long startTime = clockHolder.systemMillis();
 
         try{
