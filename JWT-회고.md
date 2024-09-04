@@ -28,7 +28,7 @@ AccessToken, RefreshToken 이 왜 존재하는지에 대해 크게 고민해 
 
 기존 방식에서는 사용자가 로그인할 때마다 단순히 `TokenResponse`를 반환만 하고 RefreshToken을 데이터베이스에 따로 저장 하지 않았습니다. 아직 적용을 못했지만 다음에는  `RefreshToken`을 데이터베이스에 저장하여 서버가 관리 할 수 있도록 하려고 합니다.
 
-- 기존 `AccessToken`은 여전히 짧은 수명을 유지하여 보안성을 확보했습니다. `AccessToken`이 도난되더라도 짧은 시간 안에 무효화되므로 위험을 최소화할 수 있습니다.
+- 기존 `AccessToken`은 여전히 짧은 수명을 유지하여 보안성을 확보할 수 있습니다. `AccessToken`이 도난되더라도 짧은 시간 안에 무효화되므로 위험을 최소화할 수 있습니다.
 - `AccessToken`이 만료될 때 `RefreshToken`을 통해 새로운 `AccessToken`을 발급받을 수 있습니다.
 - 만약 `RefreshToken`이 탈취를 당해도 서버는 토큰을 무효화 할 수 있습니다.
 
