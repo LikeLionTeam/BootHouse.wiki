@@ -3,11 +3,11 @@
 ### ❗ [Home](https://github.com/LikeLionTeam/BootHouse/wiki)
 
 ### ❗ 트러블 슈팅
-- []()
+- [AOP](https://github.com/LikeLionTeam/BootHouse/wiki/AOP-%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
 - []()
 ### ❗ 회고
-- [JWT](https://github.com/LikeLionTeam/BootHouse/wiki/JWT-%ED%9A%8C%EA%B3%A0)
-- []()
+- [**도메인을 프로젝트에 도입한 이유**](https://github.com/LikeLionTeam/BootHouse/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%84-%EB%8F%84%EC%9E%85%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+- [**JWT**](https://github.com/LikeLionTeam/BootHouse/wiki/JWT-%ED%9A%8C%EA%B3%A0)
 - []()
 - []()
 - []()
