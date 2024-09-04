@@ -6,7 +6,7 @@
 - []()
 - []()
 ### ❗ 회고
-- []()
+- [JWT](https://github.com/LikeLionTeam/BootHouse/wiki/JWT-%ED%9A%8C%EA%B3%A0)
 - []()
 - []()
 - []()
