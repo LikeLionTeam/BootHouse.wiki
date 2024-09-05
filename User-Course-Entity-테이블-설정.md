@@ -333,22 +333,22 @@ public class UserEntity extends BaseTimeEntity {
 
 ### **`mappedBy`와 `JoinColumn`의 역할 차이**
 
-- **기존 방식**: `@JoinColumn`을 사용하여 관계의 소유권을 `CourseEntity`와 `UserEntity` 쪽에서 각각 설정했지만, 이 방식은 양방향 관계에서 중복된 관계 설정을 유발할 수 있습니다. 그 결과 `user_id`와 `course_id`에 대한 명확한 값이 설정되지 않을 수 있으며, 이는 `null value in column "user_id" of relation "user_courses"`와 같은 오류를 초래합니다.
-- **변경된 방식**: `mappedBy` 속성을 사용함으로써, `UserCourseEntity`가 관계의 주체임을 명확히 설정했습니다. 즉, 이제 `UserCourseEntity`는 `UserEntity`와 `CourseEntity` 사이의 관계를 관리하는 역할을 맡고 있습니다. 따라서 데이터베이스에서 `user_id`와 `course_id`가 명확하게 관리됩니다.
+- **기존 방식**: `@JoinColumn`을 사용하여 관계의 소유권을 `CourseEntity`와 `UserEntity` 쪽에서 각각 설정했지만, 이 방식은 양방향 관계에서 중복된 관계 설정을 유발할 수 있음. 따라서 `user_id`와 `course_id`에 대한 명확한 값이 설정되지 않을 수 있으며, 이는 `null value in column "user_id" of relation "user_courses"`와 같은 오류를 초래함.
+- **변경된 방식**: `mappedBy` 속성을 사용함으로써, `UserCourseEntity`가 관계의 주체임을 명확히 설정했. 즉, 이제 `UserCourseEntity`는 `UserEntity`와 `CourseEntity` 사이의 관계를 관리하는 역할을 맡고 있게됨. 따라서 데이터베이스에서 `user_id`와 `course_id`가 명확하게 관리될 수 있음.
 
-**핵심**: `mappedBy`는 관계의 소유자가 `UserCourseEntity`임을 명확히 하고, 관계를 유지하는 주체를 하나로 통일하여 불필요한 `null` 값을 방지했습니다.
+**핵심**: `mappedBy`는 관계의 소유자가 `UserCourseEntity`임을 명확히 하고, 관계를 유지하는 주체를 하나로 통일하여 불필요한 `null` 값을 방지.
 
 ### **`nullable = false`의 중요성**
 
-- **기존 방식**: `@JoinColumn`에 `nullable = false`가 설정되지 않아서, 관계 설정이 명확하지 않거나 잘못된 경우 `user_id`나 `course_id`가 `null`로 들어가는 문제가 발생할 수 있습니다. 이로 인해 데이터베이스에서 `null` 값이 허용되지 않는 컬럼에 `null`이 삽입되며 오류가 발생했습니다.
-- **변경된 방식**: `@JoinColumn(name = "user_id", nullable = false)` 및 `@JoinColumn(name = "course_id", nullable = false)`로 설정함으로써, 해당 관계가 반드시 존재해야 하며, `null` 값이 삽입되지 않도록 강제했습니다.
+- **기존 방식**: `@JoinColumn`에 `nullable = false`가 설정되지 않아서, 관계 설정이 명확하지 않거나 잘못된 경우 `user_id`나 `course_id`가 `null`로 들어가는 문제가 발생할 수 있음. 이로 인해 데이터베이스에서 `null` 값이 허용되지 않는 컬럼에 `null`이 삽입되며 오류가 발생하게 됨.
+- **변경된 방식**: `@JoinColumn(name = "user_id", nullable = false)` 및 `@JoinColumn(name = "course_id", nullable = false)`로 설정함으로써, 해당 관계가 반드시 존재해야 하며, `null` 값이 삽입되지 않도록 강제.
 
-**핵심**: `nullable = false`로 데이터 무결성을 유지하고, 관계가 반드시 설정되도록 보장했습니다.
+**핵심**: `nullable = false`로 데이터 무결성을 유지하고, 관계가 반드시 설정되도록 보장.
 
 ### **연관 관계 설정 방식 통일**
 
-- **기존 방식**: `@JoinColumn`을 사용하여 양쪽에서 관계를 각각 관리했기 때문에 양방향 관계에서 서로 다른 엔티티 간의 일관된 연결이 보장되지 않았습니다.
-- **변경된 방식**: `mappedBy`를 통해 관계의 소유자가 명확해지면서, 관계를 관리하는 책임이 `UserCourseEntity`에 집중되었습니다. 이는 엔티티 간의 관계를 더 명확하고 일관되게 설정할 수 있게 했습니다.
+- **기존 방식**: `@JoinColumn`을 사용하여 양쪽에서 관계를 각각 관리했기 때문에 양방향 관계에서 서로 다른 엔티티 간의 일관된 연결이 보장되지 않음.
+- **변경된 방식**: `mappedBy`를 통해 관계의 소유자가 명확해지면서, 관계를 관리하는 책임이 `UserCourseEntity`에 집중. 엔티티 간의 관계를 더 명확하고 일관되게 설정할 수 있게함.
 
-**핵심**: 관계의 관리 주체를 명확히 하여 불필요한 중복 설정 및 관계 설정 오류를 방지했습니다.
+**핵심**: 관계의 관리 주체를 명확히 하여 불필요한 중복 설정 및 관계 설정 오류를 방지.
 
