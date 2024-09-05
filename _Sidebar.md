@@ -4,7 +4,6 @@
 
 ### ❗ 트러블 슈팅
 - [**AOP**](https://github.com/LikeLionTeam/BootHouse/wiki/AOP-%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
-
 - [**JPA Specification, fetch join**](https://github.com/LikeLionTeam/BootHouse/wiki/JPA-Specification,-Fetch-join-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
 
 ### ❗ 회고
