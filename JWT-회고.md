@@ -6,7 +6,8 @@ AccessToken, RefreshToken 이 왜 존재하는지에 대해 크게 고민해 
 // 과거에 토이프로젝트에서 사용했던 JWT 코드 일부
 // Refresh 토큰을 따로 저장하지 않고 TokenResponse에 담아 쿠키 형태로 바로 사용
     @Builder
-    public TokenResponse(String accessToken, LocalDateTime accessTokenExpiredAt, String refreshToken, LocalDateTime refreshTokenExpiredAt) {
+    public TokenResponse(String accessToken, LocalDateTime accessTokenExpiredAt, String refreshToken, 
+                     LocalDateTime refreshTokenExpiredAt) {
         this.accessToken = accessToken;
         this.accessTokenExpiredAt = accessTokenExpiredAt;
         this.refreshToken = refreshToken;
