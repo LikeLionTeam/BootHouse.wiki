@@ -9,6 +9,5 @@
 - [**Crawling**](https://github.com/LikeLionTeam/BootHouse/wiki/Crawling-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 
 ### ❗ 회고
-- [**도메인 계층을 프로젝트에 도입한 이유**](https://github.com/LikeLionTeam/BootHouse/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%84-%EB%8F%84%EC%9E%85%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 - [**성능 최적화(JMeter)**](https://github.com/LikeLionTeam/BootHouse/wiki/%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [**JWT**](https://github.com/LikeLionTeam/BootHouse/wiki/JWT-%ED%9A%8C%EA%B3%A0)
