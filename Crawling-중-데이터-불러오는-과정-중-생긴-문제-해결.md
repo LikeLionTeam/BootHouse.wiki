@@ -40,6 +40,7 @@ List<WebElement> elements = webDriver.findElements(By.cssSelector("body > main >
 
 ### 1-1. `Thread.sleep` 대신 `WebDriverWait` 사용
 
+- 처음에는 `Thread.sleep`을 통해 대기 시간을 확보하는 방식 사용 → 무조건 지정된 시간만큼 대기하기 때문에 비효율적인 해결 방식임을 인지.
 - `Thread.sleep`을 제거하고, `WebDriverWait`을 활용하여 특정 요소가 나타날 때까지 대기하도록 수정.
 
 ### 1-2. 대기 코드 추가
@@ -55,6 +56,7 @@ List<WebElement> elements = webDriver.findElements(By.cssSelector("body > main >
 **1. WebDriverWait 적용 및 대기 코드 추가**
 
 ```java
+// Thread.sleep(2000); 비효율적 문제 해결 방식
 WebDriverWait wait = new WebDriverWait(webDriver, Duration.ofSeconds(10));
 
 // 카테고리별 url에 접속
